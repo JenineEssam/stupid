@@ -1,0 +1,43 @@
+# Core Flask Application
+Flask==2.3.3
+Flask-CORS==4.0.0
+Werkzeug==2.3.7
+
+# Data Processing and Analysis
+pandas==2.0.3
+numpy==1.24.3
+scipy==1.11.1
+
+# HTTP Requests and API Integration
+requests==2.31.0
+urllib3==2.0.4
+
+# XML/JSON Processing for Real Data Sources
+lxml==4.9.3
+xmltodict==0.13.0
+beautifulsoup4==4.12.2
+
+# Database and Storage
+# sqlite3 is included with Python standard library
+
+# Built-in Python modules (no installation required)
+# pathlib - built-in
+# logging - built-in  
+# datetime - built-in
+# typing - built-in
+# collections - built-in
+# json - built-in
+# zipfile - built-in
+# os - built-in
+# sys - built-in
+
+# Data Validation and Processing
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Optional: For enhanced CSV/Excel processing if needed
+openpyxl==3.1.2
+
+# Development and Testing (optional)
+pytest==7.4.0
+pytest-flask==1.2.0
